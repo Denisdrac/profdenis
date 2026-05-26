@@ -1,0 +1,121 @@
+[10-May-2026 17:24:00 UTC] PHP Parse error:  syntax error, unexpected '?', expecting function (T_FUNCTION) or const (T_CONST) in /home/eytsrl/tec-profdenis.eytsrl.com/config/database.php on line 6
+[10-May-2026 17:24:11 UTC] PHP Parse error:  syntax error, unexpected '?', expecting function (T_FUNCTION) or const (T_CONST) in /home/eytsrl/tec-profdenis.eytsrl.com/config/database.php on line 6
+[10-May-2026 17:24:39 UTC] PHP Parse error:  syntax error, unexpected '?', expecting function (T_FUNCTION) or const (T_CONST) in /home/eytsrl/tec-profdenis.eytsrl.com/config/database.php on line 6
+[10-May-2026 17:26:27 UTC] PHP Parse error:  syntax error, unexpected '?', expecting function (T_FUNCTION) or const (T_CONST) in /home/eytsrl/tec-profdenis.eytsrl.com/config/database.php on line 6
+[10-May-2026 17:26:30 UTC] PHP Parse error:  syntax error, unexpected '?', expecting function (T_FUNCTION) or const (T_CONST) in /home/eytsrl/tec-profdenis.eytsrl.com/config/database.php on line 6
+[10-May-2026 17:30:50 UTC] PHP Notice:  session_start(): A session had already been started - ignoring in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 10
+[10-May-2026 17:30:50 UTC] PHP Parse error:  syntax error, unexpected '?', expecting function (T_FUNCTION) or const (T_CONST) in /home/eytsrl/tec-profdenis.eytsrl.com/config/database.php on line 6
+[10-May-2026 17:35:03 UTC] DB Error: SQLSTATE[28000] [1045] Access denied for user 'usuario_cpanel_aqui'@'localhost' (using password: YES)
+[10-May-2026 17:35:10 UTC] DB Error: SQLSTATE[28000] [1045] Access denied for user 'usuario_cpanel_aqui'@'localhost' (using password: YES)
+[10-May-2026 17:35:29 UTC] DB Error: SQLSTATE[28000] [1045] Access denied for user 'usuario_cpanel_aqui'@'localhost' (using password: YES)
+[10-May-2026 17:35:41 UTC] DB Error: SQLSTATE[28000] [1045] Access denied for user 'usuario_cpanel_aqui'@'localhost' (using password: YES)
+[10-May-2026 17:37:32 UTC] DB Error: SQLSTATE[28000] [1045] Access denied for user 'usuario_cpanel_aqui'@'localhost' (using password: YES)
+[10-May-2026 17:37:52 UTC] DB Error: SQLSTATE[28000] [1045] Access denied for user 'usuario_cpanel_aqui'@'localhost' (using password: YES)
+[10-May-2026 17:39:38 UTC] DB Error: SQLSTATE[28000] [1045] Access denied for user 'usuario_cpanel_aqui'@'localhost' (using password: YES)
+[10-May-2026 17:39:44 UTC] DB Error: SQLSTATE[28000] [1045] Access denied for user 'usuario_cpanel_aqui'@'localhost' (using password: YES)
+[10-May-2026 18:19:02 UTC] PHP Notice:  session_start(): A session had already been started - ignoring in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 24
+[10-May-2026 18:19:02 UTC] PHP Notice:  session_start(): A session had already been started - ignoring in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 27
+[10-May-2026 18:19:02 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'eytsrl_tecnificacion_bd.dietas_asignadas' doesn't exist in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php:44
+Stack trace:
+#0 /home/eytsrl/tec-profdenis.eytsrl.com/admin.php(44): PDO->query('SELECT COUNT(*)...')
+#1 {main}
+  thrown in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 44
+[10-May-2026 18:20:40 UTC] PHP Notice:  session_start(): A session had already been started - ignoring in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 24
+[10-May-2026 18:20:40 UTC] PHP Notice:  session_start(): A session had already been started - ignoring in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 27
+[10-May-2026 18:21:07 UTC] PHP Notice:  session_start(): A session had already been started - ignoring in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 24
+[10-May-2026 18:21:07 UTC] PHP Notice:  session_start(): A session had already been started - ignoring in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 27
+[10-May-2026 18:21:08 UTC] PHP Notice:  session_start(): A session had already been started - ignoring in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 24
+[10-May-2026 18:21:08 UTC] PHP Notice:  session_start(): A session had already been started - ignoring in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 27
+[10-May-2026 18:21:10 UTC] PHP Notice:  session_start(): A session had already been started - ignoring in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 24
+[10-May-2026 18:21:10 UTC] PHP Notice:  session_start(): A session had already been started - ignoring in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 27
+[10-May-2026 18:21:10 UTC] PHP Notice:  session_start(): A session had already been started - ignoring in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 24
+[10-May-2026 18:21:10 UTC] PHP Notice:  session_start(): A session had already been started - ignoring in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 27
+[10-May-2026 18:21:11 UTC] PHP Notice:  session_start(): A session had already been started - ignoring in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 24
+[10-May-2026 18:21:11 UTC] PHP Notice:  session_start(): A session had already been started - ignoring in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 27
+[10-May-2026 18:46:15 UTC] PHP Parse error:  syntax error, unexpected '<', expecting end of file in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 2
+[10-May-2026 18:46:17 UTC] PHP Parse error:  syntax error, unexpected '<', expecting end of file in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 2
+[10-May-2026 18:46:45 UTC] PHP Parse error:  syntax error, unexpected '<', expecting end of file in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 2
+[10-May-2026 18:51:12 UTC] PHP Parse error:  syntax error, unexpected '<', expecting end of file in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 2
+[10-May-2026 18:51:19 UTC] PHP Parse error:  syntax error, unexpected '<', expecting end of file in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 2
+[10-May-2026 18:51:32 UTC] PHP Parse error:  syntax error, unexpected '<', expecting end of file in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 2
+[10-May-2026 18:54:26 UTC] PHP Parse error:  syntax error, unexpected 'endif' (T_ENDIF), expecting end of file in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 471
+[10-May-2026 18:54:38 UTC] PHP Parse error:  syntax error, unexpected 'endif' (T_ENDIF), expecting end of file in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 471
+[10-May-2026 18:54:43 UTC] PHP Parse error:  syntax error, unexpected 'endif' (T_ENDIF), expecting end of file in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 471
+[10-May-2026 19:02:41 UTC] PHP Parse error:  syntax error, unexpected 'elseif' (T_ELSEIF), expecting end of file in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 239
+[10-May-2026 19:02:44 UTC] PHP Parse error:  syntax error, unexpected 'elseif' (T_ELSEIF), expecting end of file in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 239
+[10-May-2026 19:02:45 UTC] PHP Parse error:  syntax error, unexpected 'elseif' (T_ELSEIF), expecting end of file in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 239
+[10-May-2026 19:02:50 UTC] PHP Parse error:  syntax error, unexpected 'elseif' (T_ELSEIF), expecting end of file in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 239
+[10-May-2026 19:02:50 UTC] PHP Parse error:  syntax error, unexpected 'elseif' (T_ELSEIF), expecting end of file in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 239
+[10-May-2026 19:02:52 UTC] PHP Parse error:  syntax error, unexpected 'elseif' (T_ELSEIF), expecting end of file in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 239
+[10-May-2026 19:03:53 UTC] PHP Parse error:  syntax error, unexpected 'elseif' (T_ELSEIF), expecting end of file in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 239
+[10-May-2026 19:08:18 UTC] PHP Parse error:  syntax error, unexpected 'elseif' (T_ELSEIF), expecting end of file in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 195
+[10-May-2026 19:08:27 UTC] PHP Parse error:  syntax error, unexpected 'elseif' (T_ELSEIF), expecting end of file in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 195
+[10-May-2026 19:19:58 UTC] PHP Parse error:  syntax error, unexpected 'elseif' (T_ELSEIF), expecting end of file in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 396
+[10-May-2026 20:52:53 UTC] PHP Parse error:  syntax error, unexpected '<', expecting elseif (T_ELSEIF) or else (T_ELSE) or endif (T_ENDIF) in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 111
+[10-May-2026 20:53:32 UTC] PHP Parse error:  syntax error, unexpected '<', expecting elseif (T_ELSEIF) or else (T_ELSE) or endif (T_ENDIF) in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 111
+[10-May-2026 20:53:37 UTC] PHP Parse error:  syntax error, unexpected '<', expecting elseif (T_ELSEIF) or else (T_ELSE) or endif (T_ENDIF) in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 111
+[10-May-2026 20:57:32 UTC] PHP Parse error:  syntax error, unexpected 'elseif' (T_ELSEIF), expecting end of file in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 275
+[10-May-2026 20:57:59 UTC] PHP Parse error:  syntax error, unexpected ':' in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 268
+[10-May-2026 20:58:03 UTC] PHP Parse error:  syntax error, unexpected ':' in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 268
+[10-May-2026 20:58:34 UTC] PHP Parse error:  syntax error, unexpected 'elseif' (T_ELSEIF), expecting end of file in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 268
+[10-May-2026 20:58:36 UTC] PHP Parse error:  syntax error, unexpected 'elseif' (T_ELSEIF), expecting end of file in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 268
+[10-May-2026 20:58:37 UTC] PHP Parse error:  syntax error, unexpected 'elseif' (T_ELSEIF), expecting end of file in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 268
+[10-May-2026 20:58:42 UTC] PHP Parse error:  syntax error, unexpected 'elseif' (T_ELSEIF), expecting end of file in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 268
+[10-May-2026 20:58:44 UTC] PHP Parse error:  syntax error, unexpected 'elseif' (T_ELSEIF), expecting end of file in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 268
+[10-May-2026 20:59:29 UTC] PHP Parse error:  syntax error, unexpected 'elseif' (T_ELSEIF), expecting end of file in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 268
+[10-May-2026 20:59:31 UTC] PHP Parse error:  syntax error, unexpected 'elseif' (T_ELSEIF), expecting end of file in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 268
+[10-May-2026 21:12:51 UTC] PHP Notice:  Undefined variable: a in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 76
+[10-May-2026 21:13:08 UTC] PHP Notice:  Undefined variable: a in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 76
+[10-May-2026 21:13:13 UTC] PHP Notice:  Undefined variable: a in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 76
+[10-May-2026 21:13:14 UTC] PHP Notice:  Undefined variable: a in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 76
+[10-May-2026 21:14:42 UTC] PHP Notice:  Undefined variable: a in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 76
+[10-May-2026 21:14:44 UTC] PHP Notice:  Undefined variable: a in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 76
+[10-May-2026 21:14:48 UTC] PHP Notice:  Undefined variable: a in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 76
+[10-May-2026 21:15:33 UTC] PHP Notice:  Undefined variable: a in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 76
+[10-May-2026 21:15:35 UTC] PHP Notice:  Undefined variable: a in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 76
+[10-May-2026 21:19:55 UTC] PHP Notice:  Undefined variable: a in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 76
+[10-May-2026 21:21:58 UTC] PHP Notice:  Undefined variable: a in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 76
+[10-May-2026 21:22:01 UTC] PHP Notice:  Undefined variable: a in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 76
+[10-May-2026 21:22:05 UTC] PHP Notice:  Undefined variable: a in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 76
+[10-May-2026 21:22:08 UTC] PHP Notice:  Undefined variable: a in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 76
+[10-May-2026 21:24:36 UTC] PHP Notice:  Undefined variable: a in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 76
+[10-May-2026 21:24:40 UTC] PHP Notice:  Undefined variable: a in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 76
+[10-May-2026 21:24:42 UTC] PHP Notice:  Undefined variable: a in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 76
+[10-May-2026 21:24:44 UTC] PHP Notice:  Undefined variable: a in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 76
+[10-May-2026 21:24:47 UTC] PHP Notice:  Undefined variable: a in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 76
+[10-May-2026 22:35:43 UTC] PHP Notice:  Undefined variable: a in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 76
+[10-May-2026 22:35:50 UTC] PHP Notice:  Undefined variable: a in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 76
+[10-May-2026 23:07:44 UTC] PHP Notice:  Undefined variable: a in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 76
+[10-May-2026 23:07:47 UTC] PHP Notice:  Undefined variable: a in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 76
+[10-May-2026 23:07:55 UTC] PHP Notice:  Undefined variable: a in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 76
+[10-May-2026 23:10:19 UTC] PHP Notice:  Undefined variable: a in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 76
+[11-May-2026 00:15:06 UTC] PHP Notice:  Undefined variable: a in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 76
+[11-May-2026 00:15:12 UTC] PHP Notice:  Undefined variable: a in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 76
+[11-May-2026 00:15:13 UTC] PHP Notice:  Undefined variable: a in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 76
+[11-May-2026 00:15:14 UTC] PHP Notice:  Undefined variable: a in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 76
+[11-May-2026 00:15:16 UTC] PHP Notice:  Undefined variable: a in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 76
+[11-May-2026 00:15:23 UTC] PHP Notice:  Undefined variable: a in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 76
+[11-May-2026 00:15:28 UTC] PHP Notice:  Undefined variable: a in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 76
+[11-May-2026 00:15:28 UTC] PHP Notice:  Undefined variable: a in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 76
+[11-May-2026 00:15:37 UTC] PHP Notice:  Undefined variable: a in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 76
+[11-May-2026 00:15:38 UTC] PHP Notice:  Undefined variable: a in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 76
+[11-May-2026 00:15:40 UTC] PHP Notice:  Undefined variable: a in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 76
+[11-May-2026 00:42:43 UTC] PHP Notice:  Undefined variable: a in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 76
+[11-May-2026 01:48:39 UTC] PHP Notice:  Undefined variable: a in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 76
+[11-May-2026 01:48:44 UTC] PHP Notice:  Undefined variable: a in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 76
+[11-May-2026 01:48:46 UTC] PHP Notice:  Undefined variable: a in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 76
+[11-May-2026 01:48:47 UTC] PHP Notice:  Undefined variable: a in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 76
+[11-May-2026 01:48:48 UTC] PHP Notice:  Undefined variable: a in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 76
+[26-May-2026 18:14:40 UTC] PHP Notice:  Undefined variable: a in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 76
+[26-May-2026 18:14:46 UTC] PHP Notice:  Undefined variable: a in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 76
+[26-May-2026 18:14:47 UTC] PHP Notice:  Undefined variable: a in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 76
+[26-May-2026 18:14:48 UTC] PHP Notice:  Undefined variable: a in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 76
+[26-May-2026 18:14:49 UTC] PHP Notice:  Undefined variable: a in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 76
+[26-May-2026 18:14:50 UTC] PHP Notice:  Undefined variable: a in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 76
+[26-May-2026 18:14:50 UTC] PHP Notice:  Undefined variable: a in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 76
+[26-May-2026 18:14:51 UTC] PHP Notice:  Undefined variable: a in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 76
+[26-May-2026 18:14:51 UTC] PHP Notice:  Undefined variable: a in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 76
+[26-May-2026 18:14:52 UTC] PHP Notice:  Undefined variable: a in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 76
+[26-May-2026 18:14:53 UTC] PHP Notice:  Undefined variable: a in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 76
+[26-May-2026 18:14:55 UTC] PHP Notice:  Undefined variable: a in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 76
+[26-May-2026 18:14:56 UTC] PHP Notice:  Undefined variable: a in /home/eytsrl/tec-profdenis.eytsrl.com/admin.php on line 76
